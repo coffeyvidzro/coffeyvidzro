@@ -29,7 +29,7 @@ export const USES: Metadata = {
 
 export const WRITING: Metadata = {
   title: "Writing",
-  description: "Thoughts, notes, and essays on software, design, and life.",
+  description: "Essays on product engineering, distributed systems, telecommunications, and AI infrastructure.",
 };
 
 export const SOCIALS: Social[] = [
