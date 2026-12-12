@@ -1,6 +1,6 @@
 # Coffey Vidzro
 
-I'm a Ghanaian product engineer and founder of [Leamout](https://leamout.com). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
+I'm a product engineer and founder of [Leamout](https://leamout.com). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
 
 I'm building a runtime and control plane for autonomous voice agents, with an emphasis on reliable real-time communication and execution.
 

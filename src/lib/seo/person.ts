@@ -18,7 +18,7 @@ export function personSchema(): Person {
     jobTitle: "Product Engineer",
     url: SITE.url,
     description:
-      "Coffey Vidzro is a Ghanaian product engineer and founder of Leamout, working on communications infrastructure and autonomous voice agents.",
+      "Coffey Vidzro is a product engineer and founder of Leamout, working on communications infrastructure and autonomous voice agents.",
     nationality: {
       "@type": "Country",
       name: "Ghana",

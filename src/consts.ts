@@ -9,12 +9,12 @@ export const SITE: Site = {
 export const HOME: Metadata = {
   title: "Coffey Vidzro — Product Engineer",
   description:
-    "I'm Coffey Vidzro, a Ghanaian product engineer and founder building Leamout, infrastructure for autonomous voice agents.",
+    "I'm Coffey Vidzro, a product engineer and founder building Leamout, infrastructure for autonomous voice agents.",
 };
 
 export const ABOUT: Metadata = {
   title: "About Coffey Vidzro — Product Engineer",
-  description: "Coffey Vidzro is a Ghanaian product engineer working on communications infrastructure, distributed systems, and autonomous voice agents.",
+  description: "Coffey Vidzro is a product engineer working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
 export const NOW: Metadata = {
