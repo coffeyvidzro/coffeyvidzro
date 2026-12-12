@@ -9,7 +9,7 @@ export function websiteSchema(): WebSite {
     name: SITE.name,
     url: SITE.url,
     description:
-      "The personal website of Coffey Vidzro, a Ghanaian software engineer and founder of Leamout.",
+      "The personal website of Coffey Vidzro, a Ghanaian product engineer and founder of Leamout.",
     inLanguage: "en-GH",
     publisher: { "@id": PERSON_ID },
   };
