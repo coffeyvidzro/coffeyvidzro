@@ -5,18 +5,18 @@ import { HOME } from "../consts";
 
 <IndexLayout title={HOME.title} description={HOME.description}>
   <div class="home">
-    <h1 class="sr-only">Coffey Vidzro</h1>
+    <h1>Product Engineer</h1>
 
     <p>
-      I'm Coffey Vidzro, a Ghanaian software engineer interested in building the
-      infrastructure behind modern communication.
+      I'm Coffey Vidzro, a product engineer building products and
+      infrastructure for modern communication.
     </p>
     <p>
       I'm currently building <a href="https://leamout.com">Leamout</a>, a
       carrier-grade runtime and control plane for autonomous voice agents.
     </p>
     <p class="more">
-      <a href="/about">More about me</a>
+      <a href="/about">More about me</a> · <a href="/writing">Read my writing</a>
     </p>
   </div>
 </IndexLayout>
@@ -24,6 +24,12 @@ import { HOME } from "../consts";
 <style>
   .home {
     padding-top: 2rem;
+  }
+
+  h1 {
+    margin: 0 0 1.25rem;
+    font-size: var(--font-size-m);
+    font-weight: var(--font-weight-bold);
   }
 
   p {

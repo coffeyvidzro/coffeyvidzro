@@ -1,5 +1,6 @@
 import rss from "@astrojs/rss";
 import { getCollection } from "astro:content";
+import { canonicalUrl } from "../lib/seo/schema";
 import { HOME, SITE } from "../consts";
 
 type Context = {
@@ -24,7 +25,7 @@ export async function GET(context: Context) {
       title: item.data.title,
       description: item.data.description,
       pubDate: item.data.pubDate,
-      link: `/${item.id}/`,
+      link: canonicalUrl(`/${item.id}`),
     })),
   });
 }

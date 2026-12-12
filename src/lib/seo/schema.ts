@@ -10,6 +10,14 @@ export function siteUrl(path = "/"): string {
   return new URL(path, SITE.url).toString();
 }
 
+export function canonicalUrl(path = "/"): string {
+  const url = new URL(path, SITE.url);
+  url.search = "";
+  url.hash = "";
+  url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+  return url.toString();
+}
+
 export function serializeSchema(nodes: SchemaNodes): string {
   const graph: Graph = {
     "@context": "https://schema.org",

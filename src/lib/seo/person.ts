@@ -15,10 +15,10 @@ export function personSchema(): Person {
       caption: "Coffey Vidzro",
     },
     alternateName: "King Coffey Vidzro",
-    jobTitle: "Software Engineer and Founder",
+    jobTitle: "Product Engineer",
     url: SITE.url,
     description:
-      "Coffey Vidzro is a Ghanaian software engineer and founder of Leamout, working on communications infrastructure and autonomous voice agents.",
+      "Coffey Vidzro is a product engineer and founder of Leamout, working on communications infrastructure and autonomous voice agents.",
     nationality: {
       "@type": "Country",
       name: "Ghana",
@@ -33,6 +33,7 @@ export function personSchema(): Person {
       name: "C.Y.O Technical/Vocational Institute",
     },
     knowsAbout: [
+      "Product engineering",
       "Software engineering",
       "Communications infrastructure",
       "Autonomous voice agents",

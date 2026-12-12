@@ -5,6 +5,7 @@ import Header from "../components/layout/Header.astro";
 import Footer from "../components/layout/Footer.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import GradientMask from "../components/ui/GradientMask.astro";
+import { PERSON_ID } from "../lib/seo/schema";
 import { personSchema } from "../lib/seo/person";
 import { websiteSchema } from "../lib/seo/website";
 import { webpageSchema } from "../lib/seo/webpage";
@@ -27,7 +28,7 @@ const jsonLd = [
     name: title,
     description,
     type: isAbout ? "ProfilePage" : "WebPage",
-    mainEntityId: pathname === "/" ? "https://vidzro.com/#person" : undefined,
+    mainEntityId: pathname === "/" ? PERSON_ID : undefined,
   }),
 ];
 ---

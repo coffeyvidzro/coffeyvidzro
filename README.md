@@ -1,8 +1,14 @@
 # Coffey Vidzro
 
-Personal website for Coffey Vidzro, a Ghanaian software engineer and founder of Leamout.
+I'm a product engineer and founder of [Leamout](https://leamout.com). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
 
-Website: https://vidzro.com
+I'm building a runtime and control plane for autonomous voice agents, with an emphasis on reliable real-time communication and execution.
+
+[Website](https://vidzro.com) · [About](https://vidzro.com/about) · [Writing](https://vidzro.com/writing) · [LinkedIn](https://www.linkedin.com/in/coffeyvidzro)
+
+## Personal website
+
+This repository contains the source code for [vidzro.com](https://vidzro.com).
 
 ## Development
 

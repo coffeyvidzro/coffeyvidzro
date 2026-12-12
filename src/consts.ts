@@ -7,29 +7,29 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  title: "Coffey Vidzro",
+  title: "Coffey Vidzro — Product Engineer",
   description:
-    "I'm Coffey Vidzro, a Ghanaian software engineer and founder building Leamout, infrastructure for autonomous voice agents.",
+    "I'm Coffey Vidzro, a product engineer and founder building Leamout, infrastructure for autonomous voice agents.",
 };
 
 export const ABOUT: Metadata = {
-  title: "About",
-  description: "A little bit about me, and what I do.",
+  title: "About Coffey Vidzro — Product Engineer",
+  description: "Coffey Vidzro is a product engineer working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
 export const NOW: Metadata = {
-  title: "Now",
+  title: "Now | Coffey Vidzro",
   description: "What I'm focused on now.",
 };
 
 export const USES: Metadata = {
-  title: "Uses",
+  title: "Uses | Coffey Vidzro",
   description: "The tools and technologies I use.",
 };
 
 export const WRITING: Metadata = {
-  title: "Writing",
-  description: "Thoughts, notes, and essays on software, design, and life.",
+  title: "Engineering Essays | Coffey Vidzro",
+  description: "Essays on product engineering, distributed systems, telecommunications, and AI infrastructure.",
 };
 
 export const SOCIALS: Social[] = [

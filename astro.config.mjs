@@ -12,6 +12,7 @@ import { imageConfig } from "./src/utils/image-config";
 // https://astro.build/config
 export default defineConfig({
   site: "https://vidzro.com",
+  trailingSlash: "never",
   image: {
     service: {
       entrypoint: "astro/assets/services/sharp",
@@ -19,7 +20,10 @@ export default defineConfig({
     },
   },
 
-  integrations: [mdx(), sitemap()],
+  integrations: [
+    mdx(),
+    sitemap({ filter: (url) => !/^\/404(?:\.html)?\/?$/.test(new URL(url).pathname) }),
+  ],
 
   markdown: {
     shikiConfig: {

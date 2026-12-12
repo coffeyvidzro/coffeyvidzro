@@ -1,5 +1,5 @@
 import type { ProfilePage, WebPage } from "schema-dts";
-import { PERSON_ID, WEBSITE_ID, siteUrl } from "./schema";
+import { PERSON_ID, WEBSITE_ID, canonicalUrl } from "./schema";
 
 type PageOptions = {
   path: string;
@@ -16,7 +16,7 @@ export function webpageSchema({
   type = "WebPage",
   mainEntityId,
 }: PageOptions): WebPage | ProfilePage {
-  const url = siteUrl(path);
+  const url = canonicalUrl(path);
   const properties = {
     "@id": `${url}#webpage`,
     url,

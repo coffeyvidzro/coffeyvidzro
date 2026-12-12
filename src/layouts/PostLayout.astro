@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { SITE } from "../consts";
 import type { PostLayoutProps } from "../types";
 import FormattedDate from "../components/widgets/FormattedDate.astro";
 import BaseHead from "../components/layout/Head.astro";
@@ -39,7 +40,7 @@ const jsonLd = [
 
 <BaseLayout title={title} description={description} type="post">
   <BaseHead
-    title={title}
+    title={`${title} | ${SITE.name}`}
     description={description}
     image={image}
     type="article"
@@ -57,6 +58,8 @@ const jsonLd = [
         <div class="title">
           <h1>{title}</h1>
           <div class="date">
+            <a href="/about" rel="author">{SITE.name}</a>
+            <span class="separator"> · </span>
             <FormattedDate date={pubDate} />
             {
               readingTime && (
@@ -71,6 +74,9 @@ const jsonLd = [
         <article class="content">
           <slot />
         </article>
+        <nav aria-label="More writing">
+          <a href="/writing">All essays</a> · <a href="/about">About the author</a>
+        </nav>
       </div>
     </main>
     <Footer />
