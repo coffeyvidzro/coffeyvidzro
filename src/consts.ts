@@ -7,14 +7,14 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  title: "Coffey Vidzro",
+  title: "Coffey Vidzro — Product Engineer",
   description:
-    "I'm Coffey Vidzro, a Ghanaian software engineer and founder building Leamout, infrastructure for autonomous voice agents.",
+    "I'm Coffey Vidzro, a Ghanaian product engineer and founder building Leamout, infrastructure for autonomous voice agents.",
 };
 
 export const ABOUT: Metadata = {
-  title: "About",
-  description: "A little bit about me, and what I do.",
+  title: "About Coffey Vidzro — Product Engineer",
+  description: "Coffey Vidzro is a Ghanaian product engineer working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
 export const NOW: Metadata = {
