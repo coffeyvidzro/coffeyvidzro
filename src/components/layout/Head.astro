@@ -1,4 +1,5 @@
 ---
+import { canonicalUrl } from "../../lib/seo/schema";
 import { SITE } from "../../consts";
 import JsonLd from "../seo/JsonLd.astro";
 import type { SchemaNodes } from "../../lib/seo/schema";
@@ -25,7 +26,7 @@ const {
   modifiedTime,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const canonicalURL = canonicalUrl(Astro.url.pathname);
 const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
 ---
 
@@ -58,6 +59,7 @@ const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
 <meta property="og:type" content={type} />
 <meta property="og:title" content={title} />
 <meta property="og:url" content={canonicalURL} />
+<meta property="og:locale" content="en_GH" />
 <meta property="og:site_name" content={SITE.name} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={socialImage} />
@@ -92,4 +94,5 @@ const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
   title={SITE.name}
   href={new URL("/rss.xml", Astro.site)}
 />
+{type === "article" && <meta property="article:author" content={canonicalUrl("/about")} />}
 {jsonLd && <JsonLd nodes={jsonLd} />}

@@ -18,17 +18,17 @@ export const ABOUT: Metadata = {
 };
 
 export const NOW: Metadata = {
-  title: "Now",
+  title: "Now | Coffey Vidzro",
   description: "What I'm focused on now.",
 };
 
 export const USES: Metadata = {
-  title: "Uses",
+  title: "Uses | Coffey Vidzro",
   description: "The tools and technologies I use.",
 };
 
 export const WRITING: Metadata = {
-  title: "Writing",
+  title: "Engineering Essays | Coffey Vidzro",
   description: "Essays on product engineering, distributed systems, telecommunications, and AI infrastructure.",
 };
 

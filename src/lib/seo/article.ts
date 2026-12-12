@@ -1,5 +1,5 @@
 import type { BlogPosting } from "schema-dts";
-import { PERSON_ID, siteUrl } from "./schema";
+import { PERSON_ID, canonicalUrl, siteUrl } from "./schema";
 
 export type ArticleSchemaData = {
   path: string;
@@ -11,7 +11,7 @@ export type ArticleSchemaData = {
 };
 
 export function articleId(path: string): string {
-  return `${siteUrl(path)}#article`;
+  return `${canonicalUrl(path)}#article`;
 }
 
 export function articleSchema({
@@ -27,13 +27,13 @@ export function articleSchema({
     "@id": articleId(path),
     headline: title,
     description,
-    url: siteUrl(path),
-    mainEntityOfPage: siteUrl(path),
+    url: canonicalUrl(path),
+    mainEntityOfPage: { "@id": `${canonicalUrl(path)}#webpage` },
     datePublished: pubDate.toISOString(),
     ...(updatedDate ? { dateModified: updatedDate.toISOString() } : {}),
     ...(image ? { image: siteUrl(image) } : {}),
     inLanguage: "en-GH",
-    author: { "@id": PERSON_ID },
+    author: { "@type": "Person", "@id": PERSON_ID, name: "Coffey Vidzro", url: canonicalUrl("/about") },
     publisher: { "@id": PERSON_ID },
   };
 }
