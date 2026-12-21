@@ -1,10 +1,8 @@
 ---
 import "../styles/global.css";
-import BaseHead from "../components/layout/Head.astro";
-import Header from "../components/layout/Header.astro";
-import Footer from "../components/layout/Footer.astro";
-import { ClientRouter } from "astro:transitions";
-import TransitionWrapper from "../components/layout/TransitionWrapper.astro";
+import BaseHead from "../components/Head.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
 import { PERSON_ID } from "../lib/seo/schema";
 import { personSchema } from "../lib/seo/person";
 import { websiteSchema } from "../lib/seo/website";
@@ -35,7 +33,6 @@ const jsonLd = [
 
 <html lang="en-GH">
   <head>
-    <ClientRouter />
     <BaseHead
       title={title}
       description={description}
@@ -46,25 +43,11 @@ const jsonLd = [
     />
   </head>
   <body data-centered={true} style="max-width: 35rem; --content-width: 35rem;">
-    <TransitionWrapper class="page-content">
-      <Header />
-      <main>
-        <slot />
-      </main>
-      <Footer />
-    </TransitionWrapper>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
   </body>
 </html>
 
-<style is:global>
-  .page-content {
-    flex: 1;
-    min-height: 0;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .page-content main {
-    flex: 1;
-  }
-</style>
