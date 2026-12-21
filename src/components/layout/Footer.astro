@@ -12,10 +12,6 @@ const today = new Date();
       </span>
       {SITE.name}
     </div>
-    <div class="powered-by">
-      Powered by{" "}
-      <a href="https://kegryn.com">Kegryn</a>
-    </div>
   </div>
 </footer>
 <style>
@@ -30,15 +26,13 @@ const today = new Date();
 
   .footer-content {
     display: flex;
-    justify-content: space-between;
     align-items: center;
     flex-direction: row;
     flex-wrap: nowrap;
     width: 100%;
   }
 
-  .copyright,
-  .powered-by {
+  .copyright {
     white-space: nowrap;
   }
 
@@ -46,13 +40,4 @@ const today = new Date();
     opacity: 1;
   }
 
-  footer a {
-    color: var(--text-secondary);
-    text-decoration: none;
-    transition: color 0.2s ease-out;
-  }
-
-  footer a:hover {
-    color: var(--text-primary);
-  }
 </style>
