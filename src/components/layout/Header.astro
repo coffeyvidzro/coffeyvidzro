@@ -1,6 +1,5 @@
 ---
 import { SITE } from "../../consts";
-import ThemeToggle from "../../components/ui/ThemeToggle.astro";
 
 const pathname = Astro.url.pathname.replace(/\/$/, "") || "/";
 const links = [
@@ -21,7 +20,6 @@ const links = [
           {label}
         </a>
       ))}
-      <ThemeToggle />
     </div>
   </nav>
 </header>
