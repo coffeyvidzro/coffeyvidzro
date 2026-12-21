@@ -1,5 +1,5 @@
 ---
-import IndexLayout from "../layouts/IndexLayout.astro";
+import Layout from "../layouts/Layout.astro";
 import { ABOUT, SITE, SOCIALS } from "../consts";
 
 const profiles = SOCIALS.filter(
@@ -7,7 +7,7 @@ const profiles = SOCIALS.filter(
 );
 ---
 
-<IndexLayout
+<Layout
   title={ABOUT.title}
   description={ABOUT.description}
   image="/images/coffeyvidzro.jpg"
@@ -79,7 +79,7 @@ const profiles = SOCIALS.filter(
       </nav>
     </section>
   </div>
-</IndexLayout>
+</Layout>
 
 <style>
   .about {

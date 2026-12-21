@@ -1,7 +1,7 @@
 ---
-import type { TransitionProps } from "../../types";
-
-type Props = TransitionProps;
+interface Props {
+  class?: string;
+}
 
 const { class: className = "" } = Astro.props;
 ---

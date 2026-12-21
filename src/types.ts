@@ -14,13 +14,3 @@ export type Social = {
   href: string;
 };
 
-export interface TransitionProps {
-  type: "page";
-  class?: string;
-}
-
-export interface LayoutProps extends TransitionProps {
-  title?: string;
-  description?: string;
-}
-

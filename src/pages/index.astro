@@ -1,9 +1,9 @@
 ---
-import IndexLayout from "../layouts/IndexLayout.astro";
+import Layout from "../layouts/Layout.astro";
 import { HOME } from "../consts";
 ---
 
-<IndexLayout title={HOME.title} description={HOME.description}>
+<Layout title={HOME.title} description={HOME.description}>
   <div class="home">
     <h1>Product Engineer</h1>
 
@@ -18,7 +18,7 @@ import { HOME } from "../consts";
       <a href="/about">More about me</a>
     </p>
   </div>
-</IndexLayout>
+</Layout>
 
 <style>
   .home {
