@@ -1,6 +1,6 @@
 # Coffey Vidzro
 
-I'm a product engineer and founder of [Kegryn](https://github.com/kegryn/kegryn). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
+I'm a product engineer and founder of [Kegryn](https://kegryn.com). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
 
 Kegryn is a carrier-grade runtime and zero-trust identity platform for deploying autonomous voice agents. It eliminates standing credentials by verifying live call state and minting ephemeral, single-task tokens on every tool invocation.
 
