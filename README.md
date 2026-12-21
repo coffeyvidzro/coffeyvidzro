@@ -30,8 +30,6 @@ bun run build
 
 - `/`: Introduction
 - `/about`: Background
-- `/now`: Current focus
-- `/uses`: Tools and technologies
 - `/writing`: Articles and notes
 
 Articles are authored in `src/content/writing` and exposed through the writing index, RSS feed, and sitemap.
