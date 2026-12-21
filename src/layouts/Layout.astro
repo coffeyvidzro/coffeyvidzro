@@ -4,9 +4,7 @@ import BaseHead from "../components/layout/Head.astro";
 import Header from "../components/layout/Header.astro";
 import Footer from "../components/layout/Footer.astro";
 import { ClientRouter } from "astro:transitions";
-import ThemeManager from "../components/ui/ThemeManager.astro";
 import TransitionWrapper from "../components/layout/TransitionWrapper.astro";
-import GradientMask from "../components/ui/GradientMask.astro";
 import { PERSON_ID } from "../lib/seo/schema";
 import { personSchema } from "../lib/seo/person";
 import { websiteSchema } from "../lib/seo/website";
@@ -37,25 +35,23 @@ const jsonLd = [
 
 <html lang="en-GH">
   <head>
-    <ThemeManager />
     <ClientRouter />
-  <BaseHead
-    title={title}
-    description={description}
-    image={image}
-    type={isAbout ? "profile" : "website"}
-    jsonLd={noindex ? undefined : jsonLd}
-    noindex={noindex}
-  />
+    <BaseHead
+      title={title}
+      description={description}
+      image={image}
+      type={isAbout ? "profile" : "website"}
+      jsonLd={noindex ? undefined : jsonLd}
+      noindex={noindex}
+    />
   </head>
   <body data-centered={true} style="max-width: 35rem; --content-width: 35rem;">
     <TransitionWrapper class="page-content">
-    <GradientMask />
-    <Header />
-    <main>
-      <slot />
-    </main>
-    <Footer />
+      <Header />
+      <main>
+        <slot />
+      </main>
+      <Footer />
     </TransitionWrapper>
   </body>
 </html>
