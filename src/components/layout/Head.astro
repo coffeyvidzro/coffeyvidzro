@@ -9,10 +9,8 @@ interface Props {
   description: string;
   image?: string;
   noindex?: boolean;
-  type?: "website" | "article" | "profile";
+  type?: "website" | "profile";
   jsonLd?: SchemaNodes;
-  publishedTime?: Date;
-  modifiedTime?: Date;
 }
 
 const {
@@ -22,8 +20,6 @@ const {
   noindex = false,
   type = "website",
   jsonLd,
-  publishedTime,
-  modifiedTime,
 } = Astro.props;
 
 const canonicalURL = canonicalUrl(Astro.url.pathname);
@@ -44,13 +40,6 @@ const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
   type="font/woff2"
   crossorigin="anonymous"
 />
-<link
-  rel="preload"
-  href="/fonts/Besley-Italic.woff2"
-  as="font"
-  type="font/woff2"
-  crossorigin="anonymous"
-/>
 
 <title>{title}</title>
 <meta name="description" content={description} />
@@ -63,22 +52,6 @@ const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
 <meta property="og:description" content={description} />
 <meta property="og:image" content={socialImage} />
 <meta property="og:image:alt" content="Portrait of Coffey Vidzro" />
-{
-  type === "article" && publishedTime && (
-    <meta
-      property="article:published_time"
-      content={publishedTime.toISOString()}
-    />
-  )
-}
-{
-  type === "article" && modifiedTime && (
-    <meta
-      property="article:modified_time"
-      content={modifiedTime.toISOString()}
-    />
-  )
-}
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:url" content={canonicalURL} />
@@ -87,5 +60,4 @@ const socialImage = new URL(image ?? "/images/coffeyvidzro.jpg", Astro.site);
 <meta name="twitter:image" content={socialImage} />
 <meta name="twitter:image:alt" content="Portrait of Coffey Vidzro" />
 
-{type === "article" && <meta property="article:author" content={canonicalUrl("/about")} />}
 {jsonLd && <JsonLd nodes={jsonLd} />}
