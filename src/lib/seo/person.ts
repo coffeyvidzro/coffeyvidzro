@@ -41,6 +41,11 @@ export function personSchema(): Person {
       "Distributed systems",
     ],
     sameAs: SOCIALS.map(({ href }) => href),
-    worksFor: { "@type": "Organization", name: "Kegryn" },
+    worksFor: {
+      "@type": "Organization",
+      "@id": "https://kegryn.com/#organization",
+      name: "Kegryn",
+      url: "https://kegryn.com",
+    },
   };
 }
