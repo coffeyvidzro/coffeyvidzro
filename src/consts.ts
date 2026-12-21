@@ -17,11 +17,6 @@ export const ABOUT: Metadata = {
   description: "Coffey Vidzro is a product engineer and founder of Kegryn, working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
-export const WRITING: Metadata = {
-  title: "Engineering Essays | Coffey Vidzro",
-  description: "Essays on product engineering, distributed systems, telecommunications, and AI infrastructure.",
-};
-
 export const SOCIALS: Social[] = [
   {
     name: "twitter-x",
