@@ -18,7 +18,7 @@ export function personSchema(): Person {
     jobTitle: "Product Engineer",
     url: SITE.url,
     description:
-      "Coffey Vidzro is a product engineer and founder of Leamout, working on communications infrastructure and autonomous voice agents.",
+      "Coffey Vidzro is a product engineer and founder of Kegryn, working on communications infrastructure and autonomous voice agents.",
     nationality: {
       "@type": "Country",
       name: "Ghana",
@@ -41,6 +41,6 @@ export function personSchema(): Person {
       "Distributed systems",
     ],
     sameAs: SOCIALS.map(({ href }) => href),
-    worksFor: { "@id": "https://leamout.com/#organization" },
+    worksFor: { "@type": "Organization", name: "Kegryn" },
   };
 }
