@@ -1,5 +1,4 @@
 @import "./fonts.css";
-@import "./post.css";
 
 :root {
   /* Min Content Width */
@@ -31,18 +30,6 @@
   --code-bg: rgba(0, 0, 0, 0.04);
   --mark: #f3ffc4;
 
-  /* Syntax Theme  */
-  --astro-code-foreground: rgba(0, 0, 0, 0.85);
-  --astro-code-background: rgba(0, 0, 0, 0.03);
-  --astro-code-token-constant: rgba(0, 0, 0, 0.85);
-  --astro-code-token-string: rgba(0, 0, 0, 0.85);
-  --astro-code-token-comment: rgba(0, 0, 0, 0.35);
-  --astro-code-token-keyword: rgba(0, 0, 0, 0.55);
-  --astro-code-token-parameter: rgba(0, 0, 0, 0.85);
-  --astro-code-token-function: rgba(0, 0, 0, 0.85);
-  --astro-code-token-string-expression: rgba(0, 0, 0, 0.55);
-  --astro-code-token-punctuation: rgba(0, 0, 0, 0.55);
-  --astro-code-token-link: rgba(0, 0, 0, 0.55);
 }
 
 /* Light Mode (Explicit) */
@@ -56,18 +43,6 @@ html.light {
   --code-bg: rgba(0, 0, 0, 0.04);
   --mark: #f3ffc4;
 
-  /* Syntax Theme  */
-  --astro-code-foreground: rgba(0, 0, 0, 0.85);
-  --astro-code-background: rgba(0, 0, 0, 0.03);
-  --astro-code-token-constant: rgba(0, 0, 0, 0.85);
-  --astro-code-token-string: rgba(0, 0, 0, 0.85);
-  --astro-code-token-comment: rgba(0, 0, 0, 0.35);
-  --astro-code-token-keyword: rgba(0, 0, 0, 0.5);
-  --astro-code-token-parameter: rgba(0, 0, 0, 0.85);
-  --astro-code-token-function: rgba(0, 0, 0, 0.85);
-  --astro-code-token-string-expression: rgba(0, 0, 0, 0.55);
-  --astro-code-token-punctuation: rgba(0, 0, 0, 0.55);
-  --astro-code-token-link: rgba(0, 0, 0, 0.55);
 }
 
 /* Dark Mode (Explicit) */
@@ -81,18 +56,6 @@ html.dark {
   --code-bg: rgba(255, 255, 255, 0.04);
   --mark: #545b37;
 
-  /* Syntax Theme  */
-  --astro-code-foreground: rgba(255, 255, 255, 0.9);
-  --astro-code-background: rgba(255, 255, 255, 0.03);
-  --astro-code-token-constant: rgba(255, 255, 255, 0.9);
-  --astro-code-token-string: rgba(255, 255, 255, 0.9);
-  --astro-code-token-comment: rgba(255, 255, 255, 0.35);
-  --astro-code-token-keyword: rgba(255, 255, 255, 0.55);
-  --astro-code-token-parameter: rgba(255, 255, 255, 0.9);
-  --astro-code-token-function: rgba(255, 255, 255, 0.9);
-  --astro-code-token-string-expression: rgba(255, 255, 255, 0.55);
-  --astro-code-token-punctuation: rgba(255, 255, 255, 0.55);
-  --astro-code-token-link: rgba(255, 255, 255, 0.55);
 }
 
 html {
@@ -177,27 +140,6 @@ main {
   box-sizing: border-box;
 }
 
-.date {
-  margin: 0;
-  font-weight: var(--font-weight-light);
-  color: var(--text-secondary);
-  opacity: 0.75;
-  flex-shrink: 0;
-  letter-spacing: var(--spacing-s);
-  font-variant-numeric: tabular-nums;
-  font-feature-settings:
-    "tnum" 1,
-    "zero" 0,
-    "cv01" 1,
-    "cv02" 1,
-    "calt" 1,
-    "ss03" 1,
-    "ordn" 1;
-}
-
-.date .month {
-  letter-spacing: var(--spacing-m);
-}
 
 .sr-only {
   border: 0;
