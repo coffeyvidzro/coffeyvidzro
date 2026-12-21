@@ -1,8 +1,8 @@
 # Coffey Vidzro
 
-I'm a product engineer and founder of [Leamout](https://leamout.com). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
+I'm a product engineer and founder of [Kegryn](https://github.com/kegryn/kegryn). My work focuses on product engineering, distributed systems, telecommunications, and AI infrastructure.
 
-I'm building a runtime and control plane for autonomous voice agents, with an emphasis on reliable real-time communication and execution.
+Kegryn is a carrier-grade runtime and zero-trust identity platform for deploying autonomous voice agents. It eliminates standing credentials by verifying live call state and minting ephemeral, single-task tokens on every tool invocation.
 
 [Website](https://vidzro.com) · [About](https://vidzro.com/about) · [Writing](https://vidzro.com/writing) · [LinkedIn](https://www.linkedin.com/in/coffeyvidzro)
 
