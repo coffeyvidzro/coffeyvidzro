@@ -9,27 +9,12 @@ export const SITE: Site = {
 export const HOME: Metadata = {
   title: "Coffey Vidzro — Product Engineer",
   description:
-    "I'm Coffey Vidzro, a product engineer and founder building Leamout, infrastructure for autonomous voice agents.",
+    "I'm Coffey Vidzro, a product engineer and founder of Kegryn, a carrier-grade runtime and zero-trust identity platform for deploying autonomous voice agents.",
 };
 
 export const ABOUT: Metadata = {
   title: "About Coffey Vidzro — Product Engineer",
-  description: "Coffey Vidzro is a product engineer working on communications infrastructure, distributed systems, and autonomous voice agents.",
-};
-
-export const NOW: Metadata = {
-  title: "Now | Coffey Vidzro",
-  description: "What I'm focused on now.",
-};
-
-export const USES: Metadata = {
-  title: "Uses | Coffey Vidzro",
-  description: "The tools and technologies I use.",
-};
-
-export const WRITING: Metadata = {
-  title: "Engineering Essays | Coffey Vidzro",
-  description: "Essays on product engineering, distributed systems, telecommunications, and AI infrastructure.",
+  description: "Coffey Vidzro is a product engineer and founder of Kegryn, working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
 export const SOCIALS: Social[] = [

@@ -15,7 +15,7 @@ export type Social = {
 };
 
 export interface TransitionProps {
-  type: "post" | "page";
+  type: "page";
   class?: string;
 }
 
@@ -24,12 +24,3 @@ export interface LayoutProps extends TransitionProps {
   description?: string;
 }
 
-export interface PostLayoutProps {
-  title: string;
-  description: string;
-  pubDate: Date;
-  updatedDate?: Date;
-  image?: string;
-  readingTime?: string;
-  toc?: { depth: number; slug: string; text: string }[];
-}
