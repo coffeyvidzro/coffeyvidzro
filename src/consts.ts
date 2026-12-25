@@ -7,13 +7,13 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  title: "Coffey Vidzro — Product Engineer",
+  title: "Coffey Vidzro",
   description:
     "I'm Coffey Vidzro, a product engineer and founder of Kegryn, a carrier-grade runtime and zero-trust identity platform for deploying autonomous voice agents.",
 };
 
 export const ABOUT: Metadata = {
-  title: "About Coffey Vidzro — Product Engineer",
+  title: "About Me",
   description: "Coffey Vidzro is a product engineer and founder of Kegryn, working on communications infrastructure, distributed systems, and autonomous voice agents.",
 };
 
